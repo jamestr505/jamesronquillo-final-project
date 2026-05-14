@@ -7,12 +7,8 @@ This website was created for GreenTech Solutions. The website explains the compa
 HTML5
 CSS3
 JavaScript
-Mobile Web Design
+iPhone, iPad, and Android device for Mobiel testing
 
 
 # How to Run the Project
-This project is accessible at 
-
-
-# Mobile Testing
-The website was tested using browser developer tools. Screenshots were taken at desktop, tablet, and phone screen sizes.
+This project is accessible at https://jamestr505.github.io/jamesronquillo-final-project/
